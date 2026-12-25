@@ -10,7 +10,7 @@ My internship starts on 8 January, but I wanted to have RoboticsAcademy ready be
 
 ## My setup
 
-| | |
+| Part | Details |
 |---|---|
 | Computer | MacBook Air M5, 16 GB of memory |
 | System | macOS 27.3.1 |
