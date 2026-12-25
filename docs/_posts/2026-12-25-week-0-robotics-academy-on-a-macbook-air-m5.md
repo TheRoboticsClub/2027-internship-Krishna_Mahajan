@@ -37,14 +37,14 @@ These were short tests of about one minute each. I have not finished a full lap 
 
 ## A small speed test
 
-In Follow Line, I changed one number in the code: the speed, from 2.0 to 4.0.
+In Follow Line, one number in the code was changed: the speed, from 2.0 to 4.0.
 
 | Speed in the code | Simulator time | Real time | Distance |
 |---|---|---|---|
 | 2.0 | 0.98 s | 34 s | 1.94 m |
 | 4.0 | 0.98 s | 33 s | 3.89 m |
 
-With double the speed, the car went twice as far, and it stayed on the line. I only tested the straight part, not the curves. One second in the simulator took about half a minute on my Mac.
+With double the speed, the car went twice as far, and it stayed on the line. The test was only on the straight part, not the curves. One second in the simulator took about half a minute on my Mac. This is slower than in the first table, maybe because a measuring program was also running.
 
 ## What I noticed
 
