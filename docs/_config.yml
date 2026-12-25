@@ -1,0 +1,17 @@
+title: Krishna Mahajan | JdeRobot Internship 2027
+description: >-
+  Weekly blog of my internship at JdeRobot: beta testing the RoboticsAcademy
+  exercises on macOS.
+baseurl: "/2027-internship-Krishna_Mahajan"
+url: "https://theroboticsclub.github.io"
+author: Krishna Mahajan
+github_username: kris072008
+
+theme: minima
+plugins:
+  - jekyll-feed
+
+header_pages:
+  - about.md
+
+show_excerpts: true
