@@ -35,6 +35,17 @@ These were short tests of about one minute each. I have not finished a full lap 
 
 ![Obstacle Avoidance running on the Mac]({{ site.baseurl }}/assets/img/2026-12-25-obstacle-avoidance.jpg)
 
+## A small speed test
+
+In Follow Line, I changed one number in the code: the speed, from 2.0 to 4.0.
+
+| Speed in the code | Simulator time | Real time | Distance |
+|---|---|---|---|
+| 2.0 | 0.98 s | 34 s | 1.94 m |
+| 4.0 | 0.98 s | 33 s | 3.89 m |
+
+With double the speed, the car went twice as far, and it stayed on the line. I only tested the straight part, not the curves. One second in the simulator took about half a minute on my Mac.
+
 ## What I noticed
 
 - **The tools load on this M5.** Other people with an M5 saw a freeze at this step ([RoboticsApplicationManager issue 315](https://github.com/JdeRobot/RoboticsApplicationManager/issues/315)). On my Mac, Docker runs the image with QEMU and not with Rosetta, and the tools loaded in all four clean starts. This may be the reason, but I have not compared the two yet.
